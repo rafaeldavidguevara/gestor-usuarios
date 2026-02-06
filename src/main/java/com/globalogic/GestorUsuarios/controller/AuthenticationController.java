@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import javax.validation.Valid;
-
+//Comentario de prueba
 @RestController
 @RequestMapping(value = "/auth")
 @RequiredArgsConstructor
